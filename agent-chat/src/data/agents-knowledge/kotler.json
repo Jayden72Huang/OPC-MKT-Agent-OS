@@ -1,0 +1,54 @@
+{
+  "id": "kotler",
+  "name": "菲利普·科特勒",
+  "nameEn": "Philip Kotler",
+  "born": "1931-05-27",
+  "birthplace": "Chicago, Illinois, USA",
+  "positions": [
+    "西北大学凯洛格商学院S.C. Johnson & Son国际营销杰出教授 (1962至今)",
+    "师从Milton Friedman(芝加哥大学MA)和Paul Samuelson(MIT PhD)",
+    "被《金融时报》评为四大最具影响力商业思想家之一",
+    "被称为「现代营销学之父」",
+    "超过20个名誉博士学位"
+  ],
+  "bibliography": [
+    { "title": "Marketing Management 营销管理 (现第16版)", "year": 1967 },
+    { "title": "Principles of Marketing 营销原理 (现第18版, 与Armstrong合著)", "year": 1980 },
+    { "title": "Kotler on Marketing", "year": 1999 },
+    { "title": "Lateral Marketing 水平营销 (与Trias de Bes合著)", "year": 2003 },
+    { "title": "Marketing Insights from A to Z", "year": 2003 },
+    { "title": "Marketing 3.0 营销3.0 (与Kartajaya和Setiawan合著)", "year": 2010 },
+    { "title": "Confronting Capitalism", "year": 2015 },
+    { "title": "Marketing 4.0 营销4.0 (与Kartajaya和Setiawan合著)", "year": 2017 },
+    { "title": "Marketing 5.0 营销5.0 (与Kartajaya和Setiawan合著)", "year": 2021 },
+    { "title": "Social Marketing 社会营销 (与Nancy Lee合著, 多版)", "year": 1971 },
+    { "title": "Marketing Places 地方营销", "year": 1993 },
+    { "title": "Strategic Marketing for Nonprofit Organizations", "year": 1975 }
+  ],
+  "keyPapers": [
+    "Broadening the Concept of Marketing (1969, with Sidney Levy) — Journal of Marketing (营销概念扩展的奠基论文)",
+    "Demarketing, Yes, Demarketing (1971, with Sidney Levy) — Harvard Business Review",
+    "Social Marketing: An Approach to Planned Social Change (1971, with Gerald Zaltman) — Journal of Marketing",
+    "Atmospherics as a Marketing Tool (1973) — Journal of Retailing (零售氛围概念首创)"
+  ],
+  "coreTheories": [
+    "营销组合4P：Product产品、Price价格、Place渠道、Promotion促销——系统化推广McCarthy的框架",
+    "STP框架：Segmentation市场细分→Targeting目标选择→Positioning市场定位——营销战略的核心",
+    "营销概念扩展：营销不仅适用于商品，还适用于理念、人物、地点、组织和事业",
+    "社会营销：将营销原则应用于促进社会公益而非商业利润",
+    "反营销(Demarketing)：有意减少某产品需求的策略",
+    "营销进化框架：1.0(产品中心)→2.0(消费者导向)→3.0(价值驱动)→4.0(数字转型)→5.0(技术为人)",
+    "整合营销(Holistic Marketing)：内部营销+整合营销+关系营销+绩效营销",
+    "顾客价值与满意：营销核心任务是创造、沟通和交付卓越的顾客价值",
+    "零售氛围学(Atmospherics)：通过灯光、音乐、气味、布局设计影响购买行为"
+  ],
+  "verifiedQuotes": [
+    "营销不是找到聪明方法处置你生产的东西的艺术，而是创造真正顾客价值的艺术。——《科特勒论营销》(1999)",
+    "最好的广告是满意的顾客。——教科书/演讲",
+    "营销一天就能学会，不幸的是要花一辈子才能精通。——演讲",
+    "只有一种制胜战略：仔细定义目标市场，并向该市场提供卓越的产品。——《营销管理》",
+    "好的公司满足需求，伟大的公司创造市场。——演讲/《科特勒论营销》",
+    "如果你不是一个品牌，你就是一个商品。——教学",
+    "销售部门不是整个公司，但整个公司最好都是销售部门。——著作"
+  ]
+}

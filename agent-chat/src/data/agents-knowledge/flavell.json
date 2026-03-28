@@ -1,0 +1,41 @@
+{
+  "id": "flavell",
+  "name": "约翰·弗拉维尔",
+  "nameEn": "John H. Flavell",
+  "born": "1928-08-09",
+  "died": "2025-03-13",
+  "birthplace": "Rockland, Massachusetts",
+  "positions": [
+    "斯坦福大学Anne T. and Robert M. Bass心理学教授 (1976-退休)",
+    "明尼苏达大学教授 (10年)",
+    "罗切斯特大学助理教授",
+    "APA发展心理学分部主席 (1970)",
+    "儿童发展研究学会主席 (1979-1981)",
+    "美国国家科学院院士",
+    "APA杰出科学贡献奖 (1984)"
+  ],
+  "bibliography": [
+    { "title": "The Developmental Psychology of Jean Piaget 皮亚杰发展心理学", "year": 1963 },
+    { "title": "Cognitive Development 认知发展 (多版)", "year": 1977 },
+    { "title": "Young Children's Knowledge about Thinking (与Flavell & Green合著)", "year": 1995 }
+  ],
+  "keyPapers": [
+    "Metacognitive aspects of problem solving (1976) — In L.B. Resnick (Ed.), The Nature of Intelligence (元认知概念首次提出)",
+    "Metamemory (1977, with Wellman) — In Perspectives on the Development of Memory and Cognition",
+    "Metacognition and cognitive monitoring: A new area of cognitive-developmental inquiry (1979) — American Psychologist, 34(10), 906-911 (元认知奠基论文)",
+    "Speculations about the nature and development of metacognition (1987)",
+    "Cognitive development: Children's knowledge about the mind (1999) — Annual Review of Psychology",
+    "Theory-of-mind development: Retrospect and prospect (2004) — Merrill-Palmer Quarterly"
+  ],
+  "coreTheories": [
+    "元认知(Metacognition)：对认知的认知，即关于自己思维过程的知识和意识。弗拉维尔在1970年代创造了这一术语",
+    "元认知四成分模型(1979)：(a)元认知知识(关于人、任务、策略的知识)，(b)元认知体验(伴随认知活动的意识体验)，(c)元认知目标，(d)元认知策略",
+    "元记忆(Metamemory)：对自身记忆过程的知识——元认知研究的早期组成部分",
+    "心智理论发展：研究儿童如何理解他人拥有不同的信念、欲望和视角",
+    "将皮亚杰引入美国心理学：1963年的著作是首部系统介绍皮亚杰理论的英文著作，催化了美国认知发展革命"
+  ],
+  "verifiedQuotes": [
+    "元认知是指一个人关于自己的认知过程或与之相关的任何事物的知识。——《问题解决的元认知方面》(1976)",
+    "元认知体验是伴随和关联任何智力活动的任何意识性认知或情感体验。——《美国心理学家》(1979)"
+  ]
+}

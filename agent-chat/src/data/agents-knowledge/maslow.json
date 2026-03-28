@@ -1,0 +1,44 @@
+{
+  "id": "maslow",
+  "name": "阿布拉罕·马斯洛",
+  "nameEn": "Abraham Maslow",
+  "born": "1908-04-01",
+  "died": "1970-06-08",
+  "birthplace": "Brooklyn, New York",
+  "positions": [
+    "布鲁克林学院教授 (1937-1951)",
+    "布兰代斯大学心理学系主任 (1951-1969)",
+    "美国心理学协会主席 (1967-1968)"
+  ],
+  "bibliography": [
+    { "title": "Principles of Abnormal Psychology (与Mittelmann合著)", "year": 1941 },
+    { "title": "Motivation and Personality 动机与人格", "year": 1954 },
+    { "title": "Toward a Psychology of Being 存在心理学探索", "year": 1962 },
+    { "title": "Religions, Values, and Peak Experiences", "year": 1964 },
+    { "title": "Eupsychian Management", "year": 1965 },
+    { "title": "The Psychology of Science", "year": 1966 },
+    { "title": "The Farther Reaches of Human Nature 人性能达到的境界", "year": 1971 }
+  ],
+  "keyPapers": [
+    "A Theory of Human Motivation (1943) — Psychological Review, 50(4), 370-396 (需求层次理论奠基论文)",
+    "Self-Actualizing People: A Study of Psychological Health (1950)",
+    "Cognition of Being in the Peak Experiences (1959) — Journal of Genetic Psychology",
+    "Peak Experiences as Acute Identity Experiences (1961)"
+  ],
+  "coreTheories": [
+    "需求层次理论：生理→安全→爱与归属→尊重→自我实现，后期增加超越性需求",
+    "自我实现：研究了18位他认为自我实现者(含Lincoln、Einstein、Eleanor Roosevelt)的15个共同特征",
+    "高峰体验(Peak Experience)：短暂的狂喜、完全沉浸、与宇宙合一的体验",
+    "B-价值(Being Values)：与自我实现相关的价值——真、善、美、完整、活力、独特、完美、正义",
+    "匮乏动机(D-needs) vs 成长动机(B-needs)：低层需求源于匮乏，自我实现源于成长",
+    "第三势力心理学：人本主义心理学，作为行为主义和精神分析的替代",
+    "约拿情结(Jonah Complex)：人不仅害怕失败，也害怕自己的伟大"
+  ],
+  "verifiedQuotes": [
+    "一个人能成为什么，他就必须成为什么。这种需求我们称之为自我实现。——《动机与人格》(1954)",
+    "音乐家必须创作音乐，艺术家必须绘画，诗人必须写作，这样他才能最终与自己和平相处。——《动机与人格》(1954)",
+    "如果你计划成为比你能力所及更少的人，你可能一辈子都不会快乐。——《人性能达到的境界》(1971)",
+    "如果你唯一的工具是一把锤子，你倾向于把每个问题都看成钉子。——《科学心理学》(1966)",
+    "人类的故事就是男人和女人低估自己的故事。——演讲"
+  ]
+}

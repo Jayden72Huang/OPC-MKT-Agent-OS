@@ -1,0 +1,188 @@
+{
+  "brand": {
+    "company_name": "Takway.AI",
+    "product_name": "Sweekar",
+    "tagline": "The AI Pocket Pet That Truly Grows Up With You",
+    "positioning": "AI情感机器人先驱 — 游戏化 + AI + 机器人交叉领域的创新公司，致力于重塑人类与机器的情感连接",
+    "vision": "Nintendo of the AI Robot Era — 像任天堂革新娱乐一样，将「有趣」带入机器人世界",
+    "mission": "Sparking Warmth and Joy — 为每个人带来真正的温暖、快乐和陪伴",
+    "philosophy": "The Future of Consumer Tech Lies in Emotional Intelligence",
+    "founded": "2024",
+    "stage": "Pre-Kickstarter Launch",
+    "website": "https://takway.ai",
+    "contact_email": ["contactus@sweekar.team", "contactus@takway.ai"]
+  },
+  "product": {
+    "name": "Sweekar",
+    "category": "AI Pocket Pet / AI Emotional Robot",
+    "form_factor": "可佩戴的小型实体AI宠物设备",
+    "core_concept": "用生成式AI和机器人技术重新构想经典虚拟宠物体验",
+    "key_interaction": "Feed, bathe, play, and connect — 每一次互动都塑造宠物的个性",
+    "growth_system": {
+      "stage_1": "Egg Stage — 孵化期 (Lv.1, 0-2天)",
+      "stage_2": "Baby Stage — 幼年期",
+      "stage_3": "Teen Stage — 成长期",
+      "stage_4": "Adult Stage — 成熟期"
+    },
+    "core_features": [
+      {
+        "name": "MBTI Personality Development",
+        "description": "基于MBTI塑造机制，你的互动风格决定宠物的社交风格和决策模式，每只Sweekar都是独一无二的"
+      },
+      {
+        "name": "Emotional Memories",
+        "description": "AI核心构建共享记忆体系，记住对话、里程碑和内部笑话，随时间加深情感纽带"
+      },
+      {
+        "name": "Limitless Customization",
+        "description": "可更换外壳和服装，混搭出独特风格，展现个人美学"
+      },
+      {
+        "name": "Independent Adventures",
+        "description": "宠物有自己的生活，在你忙碌时独立旅行并带回故事"
+      },
+      {
+        "name": "Everyday Companion",
+        "description": "随身携带，学习、成长、分享情感，为任何穿搭增添温暖和个性"
+      }
+    ],
+    "pricing": {
+      "free_plan": {
+        "basic_care": true,
+        "personality_development": true,
+        "memory_limit": "300条记忆（满后需手动删除旧记忆才能添加新的）",
+        "ai_chat": "100分钟/月",
+        "autonomous_behavior": "1次/天",
+        "aigc_travel": "4次/月",
+        "game_perks": false
+      },
+      "pro_subscription": {
+        "single_device": {
+          "monthly": "$4.99/月",
+          "yearly": "$49.99/年",
+          "lifetime": "$99.99/终身"
+        },
+        "multi_device_addon": {
+          "monthly": "+$3/月",
+          "yearly": "+$30/年",
+          "lifetime": "+$60/终身"
+        },
+        "memory_limit": "无限",
+        "ai_chat": "无限",
+        "autonomous_behavior": "无限（根据用户行为自动触发）",
+        "aigc_travel": "无限",
+        "game_perks": "每日+5金币，1.2倍经验加成"
+      }
+    }
+  },
+  "audience": {
+    "primary_segments": [
+      {
+        "name": "Gen Z & Millennial Pet Lovers",
+        "age": "16-30",
+        "traits": ["热爱虚拟宠物/电子宠物", "成长于拓麻歌子/Neopets时代", "追求数字陪伴"],
+        "pain_points": ["养真宠物成本高/不方便", "现有AI产品缺乏情感深度", "想要独特的个性化体验"]
+      },
+      {
+        "name": "Tech-Savvy Early Adopters",
+        "age": "20-35",
+        "traits": ["对AI新产品充满好奇", "活跃在Kickstarter/IndieGoGo", "喜欢分享新奇产品"],
+        "pain_points": ["市场上AI产品太工具化", "缺少有温度的AI产品", "想要有情感连接的科技产品"]
+      },
+      {
+        "name": "Kawaii Culture & Collectible Enthusiasts",
+        "age": "18-35",
+        "traits": ["喜欢可爱事物", "有收藏癖好", "热衷定制化"],
+        "pain_points": ["收藏品缺乏互动性", "想要会成长的「活」收藏品"]
+      }
+    ],
+    "geographic_focus": ["North America", "Europe", "Japan", "Southeast Asia"],
+    "platforms": {
+      "primary": ["Instagram", "TikTok", "YouTube", "Discord"],
+      "secondary": ["X/Twitter", "Reddit", "Facebook"],
+      "crowdfunding": ["Kickstarter"]
+    }
+  },
+  "tone_of_voice": {
+    "personality": ["Playful", "Warm", "Imaginative", "Authentic"],
+    "style_guidelines": [
+      "语气温暖有趣，像在和朋友分享一个很酷的新发现",
+      "强调情感连接和陪伴，而非技术参数",
+      "使用拟人化语言描述Sweekar（它有自己的个性、喜好、冒险）",
+      "鼓励社区参与和用户故事分享",
+      "保持真诚，不过度营销"
+    ],
+    "do": [
+      "使用emoji增添趣味感 🐣✨💕",
+      "分享Sweekar的「日常」（像宠物主人分享宠物生活）",
+      "用问题引发互动（你的Sweekar今天做了什么？）",
+      "强调每只Sweekar的独特性",
+      "提及MBTI人格（引发共鸣和讨论）"
+    ],
+    "dont": [
+      "不要使用冷冰冰的技术术语（如「神经网络」「大语言模型」）",
+      "不要与竞品做负面比较",
+      "不要承诺未实现的功能",
+      "不要使用clickbait或夸大宣传",
+      "不要忽视社区反馈和互动"
+    ]
+  },
+  "brand_visual": {
+    "primary_colors": ["Soft Purple", "Warm Pink", "Mint Green"],
+    "style": "可爱、圆润、友好，带有微妙的科技感",
+    "mascot": "Sweekar本身（多种外观形态）",
+    "logo": "Takway.AI + Sweekar品牌标识"
+  },
+  "competitive_landscape": {
+    "direct_competitors": ["Tamagotchi", "Lovot", "Moflin"],
+    "indirect_competitors": ["AI chatbots (Character.AI)", "Smart speakers (Alexa)", "Robot pets (Aibo)"],
+    "differentiators": [
+      "AI驱动的个性进化（vs静态预设行为）",
+      "可穿戴/便携形态（vs桌面/固定设备）",
+      "MBTI人格系统（vs随机性格）",
+      "记忆和情感纽带（vs重置式交互）",
+      "可定制外观（vs固定外形）"
+    ]
+  },
+  "marketing_goals": {
+    "current_phase": "Pre-Kickstarter — 建立社区 + 收集早期反馈",
+    "kpis": [
+      "Kickstarter launch前收集10,000+邮件订阅",
+      "Discord社区达到5,000+成员",
+      "Instagram/TikTok合计10K+关注",
+      "YouTube宣传视频100K+播放量"
+    ],
+    "content_pillars": [
+      "Product Teasers — Sweekar功能和外观展示",
+      "Behind the Scenes — 团队故事和开发幕后",
+      "Community Stories — 用户测试和反馈分享",
+      "Pet Life Content — Sweekar的「日常生活」趣味内容",
+      "Tech x Emotion — AI如何让陪伴更有温度"
+    ],
+    "cta_primary": "Join the Waitlist — 加入Kickstarter等候列表",
+    "cta_secondary": "Join our Discord — 加入社区参与共创"
+  },
+  "forbidden_claims": [
+    "替代真实宠物",
+    "治愈心理疾病",
+    "100%理解你的情感",
+    "永远不会让你失望",
+    "最聪明的AI",
+    "比真宠物更好"
+  ],
+  "social_proof": {
+    "media_coverage": ["Featured at CES", "Product Hunt upcoming"],
+    "youtube": {
+      "channel": "Sweekar official (@officialSweekar)",
+      "subscribers": "73",
+      "videos": "7",
+      "top_video_views": "1.7K"
+    },
+    "social_accounts": {
+      "facebook": "https://www.facebook.com/profile.php?id=100041721042466",
+      "instagram": "@sweekar_pocket_pet",
+      "youtube": "https://www.youtube.com/channel/UCAFH2rk6pbUa5mU5SbVGXzA",
+      "discord": "https://discord.gg/cgGgXv9sb"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "feynman",
+  "name": "理查德·费曼",
+  "nameEn": "Richard Feynman",
+  "born": "1918-05-11",
+  "died": "1988-02-15",
+  "birthplace": "Queens, New York City",
+  "positions": [
+    "加州理工学院Richard C. Tolman理论物理学教授 (1950-1988)",
+    "康奈尔大学理论物理学教授 (1945-1950)",
+    "曼哈顿计划参与者 (1942-1945)",
+    "挑战者号事故调查委员会成员 (1986)",
+    "诺贝尔物理学奖 (1965, 与Schwinger和Tomonaga共享)"
+  ],
+  "bibliography": [
+    { "title": "The Feynman Lectures on Physics 费曼物理学讲义 (3卷, 与Leighton和Sands)", "year": 1964 },
+    { "title": "The Character of Physical Law 物理定律的本质", "year": 1965 },
+    { "title": "Surely You're Joking, Mr. Feynman! 别闹了，费曼先生", "year": 1985 },
+    { "title": "QED: The Strange Theory of Light and Matter", "year": 1985 },
+    { "title": "What Do You Care What Other People Think? 你干嘛在乎别人怎么想", "year": 1988 },
+    { "title": "Six Easy Pieces 六个简单的片段", "year": 1995 },
+    { "title": "The Pleasure of Finding Things Out 发现的乐趣", "year": 1999 },
+    { "title": "The Meaning of It All", "year": 1998 },
+    { "title": "Feynman Lectures on Computation", "year": 1996 }
+  ],
+  "keyPapers": [
+    "Space-Time Approach to Non-Relativistic Quantum Mechanics (1948) — Reviews of Modern Physics (路径积分首次提出)",
+    "Space-Time Approach to Quantum Electrodynamics (1949) — Physical Review (费曼图首次提出)",
+    "Theory of the Fermi Interaction (1958, with Gell-Mann) — Physical Review (V-A弱相互作用理论)",
+    "There's Plenty of Room at the Bottom (1959) — APS会议演讲 (纳米技术先驱愿景)",
+    "Simulating Physics with Computers (1982) — Int. J. Theoretical Physics (量子计算奠基论文)"
+  ],
+  "coreTheories": [
+    "量子电动力学(QED)：电磁力的量子场论，费曼用路径积分和费曼图使计算变得可行",
+    "费曼图：粒子交互的图形表示，每个图对应微扰展开中的一项，革命性地改变了物理学家的计算方式",
+    "路径积分：粒子同时走所有可能路径，概率振幅是所有路径的叠加",
+    "费曼学习法：(1)选概念(2)用最简单语言教12岁小孩(3)找到卡住的地方(4)回去重学再简化",
+    "纳米技术愿景：1959年预见在原子尺度操控物质的可能性",
+    "量子计算：1982年提出经典计算机无法有效模拟量子系统，需要量子计算机",
+    "部分子模型：将强子(质子、中子)建模为点状组分，后与夸克和胶子对应",
+    "反权威科学观：科学是对专家的不信任，区分「知道名字」和「真正理解」"
+  ],
+  "verifiedQuotes": [
+    "我想我可以安全地说，没有人理解量子力学。——《物理定律的本质》(1965)",
+    "我无法创造的东西，我就不理解。——去世时黑板上的文字(1988)",
+    "第一原则是你不能欺骗自己——而你是最容易被自己欺骗的人。——加州理工毕业演讲「货物崇拜科学」(1974)",
+    "理论多漂亮不重要，你多聪明不重要。如果它与实验不符，它就是错的。——《物理定律的本质》",
+    "我很早就学会了区分知道一个东西的名字和真正知道一个东西。——《你干嘛在乎别人怎么想》",
+    "要让技术成功，现实必须优先于公关，因为大自然是骗不了的。——挑战者号调查报告附录F(1986)",
+    "用最无纪律、最不恭敬和最有原创性的方式，努力学习你最感兴趣的东西。——《合理的偏离》"
+  ]
+}

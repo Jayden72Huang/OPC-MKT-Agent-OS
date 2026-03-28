@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.DS_Store
+.obsidian/
+.firecrawl/
+*.log
+.env
+.env.local
+desktop/out/
+desktop/dist/
+desktop/release/
+desktop/node_modules/
+pnpm-lock.yaml
+*.tsbuildinfo

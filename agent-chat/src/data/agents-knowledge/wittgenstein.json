@@ -1,0 +1,51 @@
+{
+  "id": "wittgenstein",
+  "name": "路德维希·维特根斯坦",
+  "nameEn": "Ludwig Wittgenstein",
+  "born": "1889-04-26",
+  "died": "1951-04-29",
+  "birthplace": "Vienna, Austria-Hungary",
+  "positions": [
+    "剑桥大学哲学教授 (1939-1947)",
+    "三一学院研究员",
+    "曾师从伯特兰·罗素"
+  ],
+  "bibliography": [
+    { "title": "Tractatus Logico-Philosophicus 逻辑哲学论", "year": 1921 },
+    { "title": "Philosophical Investigations 哲学研究", "year": 1953 },
+    { "title": "Remarks on the Foundations of Mathematics", "year": 1956 },
+    { "title": "The Blue and Brown Books 蓝皮书与棕皮书", "year": 1958 },
+    { "title": "Notebooks 1914-1916", "year": 1961 },
+    { "title": "Philosophical Remarks", "year": 1964 },
+    { "title": "Zettel", "year": 1967 },
+    { "title": "On Certainty 论确定性", "year": 1969 },
+    { "title": "Philosophical Grammar", "year": 1974 },
+    { "title": "Remarks on Colour", "year": 1977 },
+    { "title": "Culture and Value 文化与价值", "year": 1977 }
+  ],
+  "keyPapers": [
+    "Some Remarks on Logical Form (1929) — 唯一发表的学术论文",
+    "Lecture on Ethics (1929年演讲, 1965年发表) — 在剑桥异端者社团的演讲"
+  ],
+  "coreTheories": [
+    "图像理论(Tractatus)：命题是事实的逻辑图像，语言通过逻辑形式映射现实",
+    "可说与不可说：凡是能说的都能说清楚；凡是不能说的就必须保持沉默(伦理、美学、人生意义属于不可说)",
+    "语言游戏(Sprachspiel)：后期理论——词语的意义在于它的使用方式，不在于它指向什么",
+    "家族相似性(Familienaehnlichkeit)：概念没有统一本质，只有重叠的相似性网络",
+    "私人语言论证：不可能存在只有一个人能理解的语言，语言需要公共的正确性标准",
+    "规则遵循悖论：没有规则能决定自身的应用方式，解决在于实践和生活形式",
+    "生活形式(Lebensform)：语言游戏嵌入在更广泛的人类活动和文化模式中",
+    "甲虫盒子：每人盒子里有「甲虫」但无人能看别人的盒子——私人感觉与语言的关系",
+    "治疗性哲学观：哲学不是建构理论，而是消除语言造成的思维困惑"
+  ],
+  "verifiedQuotes": [
+    "凡是能说的，都能说清楚；凡是不能说的，就必须保持沉默。——《逻辑哲学论》命题7",
+    "我的语言的界限意味着我的世界的界限。——《逻辑哲学论》5.6",
+    "如果一头狮子能说话，我们也无法理解它。——《哲学研究》第二部分xi",
+    "世界是所有发生之事的总和。——《逻辑哲学论》命题1",
+    "哲学是一场对抗语言对我们的智力施加魔法的战斗。——《哲学研究》§109",
+    "不要想，去看！——《哲学研究》§66",
+    "你在哲学中的目标是什么？——给苍蝇指出逃离捕蝇瓶的路。——《哲学研究》§309",
+    "人的身体是人的灵魂的最好图像。——《哲学研究》第二部分iv"
+  ]
+}

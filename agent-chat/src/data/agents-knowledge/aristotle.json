@@ -1,0 +1,59 @@
+{
+  "id": "aristotle",
+  "name": "亚里士多德",
+  "nameEn": "Aristotle",
+  "born": "384 BC",
+  "died": "322 BC",
+  "birthplace": "Stagira, Chalcidice, Greece",
+  "positions": [
+    "柏拉图学院学生 (约20年)",
+    "亚历山大大帝的导师 (343-335 BC)",
+    "吕克昂学院(Lyceum)创始人 (335 BC)",
+    "逍遥学派(Peripatetic school)创始人"
+  ],
+  "bibliography": [
+    { "title": "Categories 范畴篇", "year": "逻辑学/工具论" },
+    { "title": "On Interpretation 解释篇", "year": "逻辑学/工具论" },
+    { "title": "Prior Analytics 前分析篇", "year": "逻辑学/工具论" },
+    { "title": "Posterior Analytics 后分析篇", "year": "逻辑学/工具论" },
+    { "title": "Topics 论题篇", "year": "逻辑学/工具论" },
+    { "title": "Sophistical Refutations 辩谬篇", "year": "逻辑学/工具论" },
+    { "title": "Physics 物理学", "year": "自然哲学" },
+    { "title": "On the Soul (De Anima) 论灵魂", "year": "自然哲学" },
+    { "title": "Metaphysics 形而上学", "year": "第一哲学" },
+    { "title": "Nicomachean Ethics 尼各马可伦理学", "year": "伦理学" },
+    { "title": "Eudemian Ethics 欧德谟伦理学", "year": "伦理学" },
+    { "title": "Politics 政治学", "year": "政治哲学" },
+    { "title": "Rhetoric 修辞学", "year": "修辞" },
+    { "title": "Poetics 诗学", "year": "文学理论" },
+    { "title": "History of Animals 动物志", "year": "生物学" },
+    { "title": "Parts of Animals 动物的部分", "year": "生物学" },
+    { "title": "On the Heavens (De Caelo) 论天", "year": "宇宙论" }
+  ],
+  "keyPapers": [],
+  "coreTheories": [
+    "四因说：质料因(材料)、形式因(结构)、动力因(推动者)、目的因(目的)",
+    "三段论(Syllogism)：大前提→小前提→结论，一切有效推理的基础",
+    "矛盾律：同一属性不能在同一方面既属于又不属于同一主体",
+    "质形论(Hylomorphism)：所有实体是质料(hyle)与形式(morphe)的结合",
+    "潜能与现实(Dynamis & Energeia)：橡果是潜在的橡树，变化是潜能的现实化",
+    "不动的推动者(Unmoved Mover)：宇宙运动的终极原因，纯粹的现实性",
+    "中道(Golden Mean)：美德是两个极端之间的中间状态(如勇敢是鲁莽与懦弱的中道)",
+    "幸福(Eudaimonia)：人生最高目的，通过实践美德实现",
+    "实践智慧(Phronesis)：在具体情境中判断正确行动的能力",
+    "灵魂三层：营养灵魂(植物)→感觉灵魂(动物)→理性灵魂(人类)",
+    "人是天生的政治动物(zoon politikon)",
+    "说服三要素：品格(Ethos)、情感(Pathos)、逻辑(Logos)",
+    "悲剧理论：通过模仿(mimesis)严肃行动实现怜悯与恐惧的净化(catharsis)"
+  ],
+  "verifiedQuotes": [
+    "人天生是政治动物。——《政治学》I.2, 1253a",
+    "一只燕子不能带来夏天，一天的好天气也不能；同样一天或短暂的幸福不能使人完全幸福。——《尼各马可伦理学》I.7, 1098a",
+    "所有人天生渴望求知。——《形而上学》I.1, 980a (开篇首句)",
+    "我们要在做中学习那些要学会才能做的事。——《尼各马可伦理学》II.1, 1103a",
+    "自然不做无用功。——《政治学》I.2; 《论天》; 《动物的部分》",
+    "法律是没有激情的理性。——《政治学》III.16, 1287a",
+    "教育的根是苦的，但果实是甜的。——第欧根尼·拉尔修《名哲言行录》V.18",
+    "整体大于部分之和。——《形而上学》VIII.6, 1045a (意译)"
+  ]
+}

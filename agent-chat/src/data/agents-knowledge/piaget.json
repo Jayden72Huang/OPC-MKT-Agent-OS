@@ -1,0 +1,53 @@
+{
+  "id": "piaget",
+  "name": "让·皮亚杰",
+  "nameEn": "Jean Piaget",
+  "born": "1896-08-09",
+  "died": "1980-09-16",
+  "birthplace": "Neuchatel, Switzerland",
+  "positions": [
+    "日内瓦大学儿童心理学教授 (1929-1980)",
+    "卢梭学院院长",
+    "国际教育局局长 (1929-1968)",
+    "日内瓦国际发生认识论中心创始人兼主任 (1955-1980)",
+    "索邦大学教授 (1952-1963)"
+  ],
+  "bibliography": [
+    { "title": "The Language and Thought of the Child 儿童的语言与思维", "year": 1923 },
+    { "title": "Judgment and Reasoning in the Child", "year": 1924 },
+    { "title": "The Child's Conception of the World 儿童的世界概念", "year": 1926 },
+    { "title": "The Moral Judgment of the Child 儿童的道德判断", "year": 1932 },
+    { "title": "The Origins of Intelligence in Children 儿童智力的起源", "year": 1936 },
+    { "title": "The Construction of Reality in the Child", "year": 1937 },
+    { "title": "Play, Dreams and Imitation in Childhood", "year": 1945 },
+    { "title": "The Psychology of Intelligence 智力心理学", "year": 1947 },
+    { "title": "Introduction to Genetic Epistemology (3 vols)", "year": 1950 },
+    { "title": "The Growth of Logical Thinking (与Inhelder合著)", "year": 1955 },
+    { "title": "Biology and Knowledge", "year": 1967 },
+    { "title": "Structuralism 结构主义", "year": 1968 },
+    { "title": "Genetic Epistemology 发生认识论", "year": 1970 },
+    { "title": "The Grasp of Consciousness", "year": 1974 }
+  ],
+  "keyPapers": [
+    "发表超过500篇论文，37卷《发生认识论研究》"
+  ],
+  "coreTheories": [
+    "认知发展四阶段：感觉运动期(0-2)→前运算期(2-7)→具体运算期(7-11)→形式运算期(12+)",
+    "图式(Schema)：组织和解释信息的心理框架",
+    "同化(Assimilation)与顺应(Accommodation)：将新信息纳入已有图式 vs 修改图式以适应新信息",
+    "平衡化(Equilibration)：同化与顺应之间寻求平衡的驱动力",
+    "建构主义：儿童通过与环境的互动主动建构知识",
+    "发生认识论：研究知识本身如何从简单到复杂发展的学科",
+    "客体永久性(Object Permanence)：理解物体在不被感知时仍然存在",
+    "守恒概念：理解物质的数量/体积不因形态变化而改变",
+    "自我中心主义：前运算期儿童无法从他人视角看问题"
+  ],
+  "verifiedQuotes": [
+    "教育的主要目标应该是培养能够做新事情的人，而不是简单重复前辈所做之事。——《算术教师》(1964)",
+    "每当你过早地教给孩子一样他本可以自己发现的东西，就是阻止了他发明它，从而无法完全理解它。——教育著作",
+    "游戏是童年的工作。——发展心理学著作",
+    "智力是当你不知道该怎么办时所用的东西。——著作",
+    "教育的目标不是增加知识量，而是为孩子创造发明和发现的可能性。——《理解就是发明》(1973)",
+    "科学知识处于永恒的进化中；它每天都在变化。——《发生认识论》(1970)"
+  ]
+}

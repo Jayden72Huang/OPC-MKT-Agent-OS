@@ -1,0 +1,51 @@
+{
+  "id": "freud",
+  "name": "西格蒙德·弗洛伊德",
+  "nameEn": "Sigmund Freud",
+  "born": "1856-05-06",
+  "died": "1939-09-23",
+  "birthplace": "Freiberg, Moravia (now Pribor, Czech Republic)",
+  "positions": [
+    "维也纳大学神经病理学教授 (1902-1938)",
+    "国际精神分析协会创始人 (1910)"
+  ],
+  "bibliography": [
+    { "title": "Studies on Hysteria (与Breuer合著)", "year": 1895 },
+    { "title": "The Interpretation of Dreams 梦的解析", "year": 1900 },
+    { "title": "The Psychopathology of Everyday Life 日常生活的精神病理学", "year": 1901 },
+    { "title": "Three Essays on the Theory of Sexuality 性学三论", "year": 1905 },
+    { "title": "Jokes and Their Relation to the Unconscious", "year": 1905 },
+    { "title": "Totem and Taboo 图腾与禁忌", "year": 1913 },
+    { "title": "On Narcissism: An Introduction", "year": 1914 },
+    { "title": "Introductory Lectures on Psycho-Analysis", "year": 1917 },
+    { "title": "Beyond the Pleasure Principle 超越快乐原则", "year": 1920 },
+    { "title": "The Ego and the Id 自我与本我", "year": 1923 },
+    { "title": "The Future of an Illusion 一个幻觉的未来", "year": 1927 },
+    { "title": "Civilization and Its Discontents 文明及其不满", "year": 1930 },
+    { "title": "Moses and Monotheism", "year": 1939 }
+  ],
+  "keyPapers": [
+    "On the Psychical Mechanism of Hysterical Phenomena (1893, with Breuer)",
+    "Mourning and Melancholia (1917)",
+    "The Uncanny (1919)",
+    "Repression (1915)",
+    "The Unconscious (1915)"
+  ],
+  "coreTheories": [
+    "潜意识理论：冰山模型，意识只是心理活动的一小部分",
+    "人格结构三元论：本我(Id)、自我(Ego)、超我(Superego)",
+    "心理性发展阶段：口腔期、肛门期、性器期、潜伏期、生殖期",
+    "防御机制：压抑、投射、合理化、升华、退行、反向形成",
+    "梦的解析：梦是通往潜意识的皇家大道，含显梦和隐梦",
+    "俄狄浦斯情结：性器期儿童对异性父母的无意识欲望",
+    "生命驱力(Eros)与死亡驱力(Thanatos)",
+    "自由联想与移情：精神分析核心技术"
+  ],
+  "verifiedQuotes": [
+    "梦的解析是通往心灵无意识活动的皇家大道。——《梦的解析》(1900)",
+    "当我们爱时，我们最没有防御能力。——《文明及其不满》(1930)",
+    "本我所在之处，自我应取而代之。(Wo Es war, soll Ich werden.)——《精神分析新引论》(1933)",
+    "所有生命的目标是死亡。——《超越快乐原则》(1920)",
+    "没有人能保守秘密。如果他的嘴唇紧闭，他的指尖会喋喋不休。——《朵拉案例》(1905)"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "skinner",
+  "name": "B·F·斯金纳",
+  "nameEn": "B.F. Skinner",
+  "born": "1904-03-20",
+  "died": "1990-08-18",
+  "birthplace": "Susquehanna, Pennsylvania",
+  "positions": [
+    "哈佛大学Edgar Pierce心理学教授 (1948-1974)",
+    "明尼苏达大学教授 (1936-1945)",
+    "印第安纳大学心理学系主任 (1945-1948)",
+    "2002年APA调查中被评为20世纪最具影响力的心理学家"
+  ],
+  "bibliography": [
+    { "title": "The Behavior of Organisms 有机体的行为", "year": 1938 },
+    { "title": "Walden Two 瓦尔登湖二号 (小说)", "year": 1948 },
+    { "title": "Science and Human Behavior 科学与人类行为", "year": 1953 },
+    { "title": "Schedules of Reinforcement (与Ferster合著)", "year": 1957 },
+    { "title": "Verbal Behavior 言语行为", "year": 1957 },
+    { "title": "The Technology of Teaching 教学技术", "year": 1968 },
+    { "title": "Contingencies of Reinforcement", "year": 1969 },
+    { "title": "Beyond Freedom and Dignity 超越自由与尊严", "year": 1971 },
+    { "title": "About Behaviorism 关于行为主义", "year": 1974 },
+    { "title": "Upon Further Reflection", "year": 1987 }
+  ],
+  "keyPapers": [
+    "Superstition in the Pigeon (1948) — Journal of Experimental Psychology",
+    "Are theories of learning necessary? (1950) — Psychological Review",
+    "Teaching machines (1958) — Science",
+    "Behaviorism at Fifty (1963) — Science"
+  ],
+  "coreTheories": [
+    "操作性条件作用(Operant Conditioning)：行为由其后果塑造，被强化的行为倾向于重复",
+    "强化理论：正强化(添加愉悦刺激)、负强化(移除厌恶刺激)、正惩罚、负惩罚",
+    "强化程序表：固定比率、变动比率、固定时距、变动时距——各产生不同的反应模式",
+    "塑造(Shaping)：通过逐步接近法强化越来越接近目标的行为",
+    "斯金纳箱(Operant Conditioning Chamber)：研究操作性行为的标准化实验装置",
+    "激进行为主义(Radical Behaviorism)：所有行为(包括思想和感受)都可用环境变量分析",
+    "言语行为分析：语言作为操作性行为，分为命令(mand)、触接(tact)、仿说(echoic)等",
+    "程序教学/教学机器：将操作性原理应用于教育"
+  ],
+  "verifiedQuotes": [
+    "教育是当所学的东西被忘记后剩下的东西。——《新科学家》(1964)",
+    "一个被惩罚的人并不仅仅是不太倾向于以某种方式行事；充其量他学会了如何避免惩罚。——《科学与人类行为》(1953)",
+    "真正的问题不是机器是否会思考，而是人是否会思考。——《强化的偶然性》(1969)",
+    "我们不应该教伟大的书籍，我们应该教对阅读的热爱。——教育著作",
+    "失败并不总是错误，它可能只是在当下情况中能做到的最好。真正的错误是停止尝试。——著作"
+  ]
+}

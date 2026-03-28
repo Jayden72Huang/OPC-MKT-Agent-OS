@@ -1,0 +1,6 @@
+{
+  "approval": {
+    "mode": "auto",
+    "autoThreshold": 7
+  }
+}

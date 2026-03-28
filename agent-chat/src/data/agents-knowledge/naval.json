@@ -1,0 +1,43 @@
+{
+  "id": "naval",
+  "name": "纳瓦尔·拉维坎特",
+  "nameEn": "Naval Ravikant",
+  "born": "1974-11-05",
+  "birthplace": "New Delhi, India",
+  "positions": [
+    "AngelList联合创始人兼前CEO (2010)",
+    "Epinions联合创始人 (1999)",
+    "天使投资人，投资200+公司包括Twitter、Uber、Notion、Postmates"
+  ],
+  "bibliography": [
+    { "title": "The Almanack of Naval Ravikant 纳瓦尔宝典 (Eric Jorgenson编撰)", "year": 2020 }
+  ],
+  "keyPapers": [
+    "How to Get Rich (without getting lucky) — 2018年Twitter长推文(40条)，后扩展为播客系列",
+    "Joe Rogan Experience #1309 (2019) — 被广泛引用的2小时对话",
+    "Tim Ferriss Show播客: Naval Ravikant on Happiness, Reducing Anxiety",
+    "AngelList博客: 关于syndicate、rolling fund和风投民主化的系列文章"
+  ],
+  "coreTheories": [
+    "特定知识(Specific Knowledge)：无法通过培训获得，只能通过天赋和好奇心习得；对你像游戏，对别人像工作",
+    "三种杠杆：劳动力(最差)、资本、代码和媒体(无许可杠杆，最佳)",
+    "产品化你自己(Productize Yourself)：找到特定知识×杠杆×社会需求的交叉点",
+    "判断力是最重要的技能：用判断力赚钱而非用时间赚钱",
+    "幸福是一种可训练的技能：欲望是你与自己签订的不满合同，减少欲望比满足欲望更有效",
+    "复利思维：所有回报——财富、关系、知识——都来自复利，复利需要时间",
+    "阅读是最高杠杆活动：读你喜欢的，直到你爱上阅读",
+    "玩长期游戏，和长期玩家一起玩",
+    "通过真实性逃避竞争(Escape competition through authenticity)"
+  ],
+  "verifiedQuotes": [
+    "追求财富，而非金钱或地位。财富是在你睡觉时还为你赚钱的资产。——How to Get Rich推文(2018)",
+    "你不会靠出租时间变富。你必须拥有股权——一份生意的所有权。——How to Get Rich推文(2018)",
+    "学会销售。学会建造。如果你两者都能，你将势不可挡。——How to Get Rich推文(2018)",
+    "欲望是你和自己签订的合同——在得到想要的东西之前保持不快乐。——播客/《纳瓦尔宝典》",
+    "健康的身体、平静的心灵、充满爱的家。这些东西买不到——必须靠自己赢得。——推文",
+    "读你喜欢的，直到你爱上阅读。——播客/《纳瓦尔宝典》",
+    "玩长期游戏，和长期玩家一起玩。生活中所有回报都来自复利。——How to Get Rich推文(2018)",
+    "代码和媒体是无许可杠杆。它们是新富人背后的杠杆。——How to Get Rich推文(2018)",
+    "通过真实性逃避竞争。——How to Get Rich推文(2018)"
+  ]
+}
